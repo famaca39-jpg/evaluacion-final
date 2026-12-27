@@ -3,7 +3,7 @@ Backend FastAPI - Clinica Aleph (P2 - No-asistencias)
 Expone indicadores de inasistencia (no-show) desde la base SQLite limpia
 generada en H2_analisis.ipynb, en modo solo lectura.
 """
-
+pip install numpy pandas matplotlib
 from pathlib import Path
 import sqlite3
 from typing import Optional
